@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<title>Demo ēdienkarte</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+h1, h2 {
+  color: #333;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  margin-bottom: 10px;
+}
+button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<h1>Restorāna demo ēdienkarte</h1>
+
+<h2>Picas</h2>
+<ul>
+  <li>Pizza Margherita - 5€ <button onclick="pasutit('Pizza Margherita')">Pasūtīt</button></li>
+  <li>Pizza Pepperoni - 6€ <button onclick="pasutit('Pizza Pepperoni')">Pasūtīt</button></li>
+</ul>
+
+<h2>Spageti</h2>
+<ul>
+  <li>Spageti Bolognese - 6€ <button onclick="pasutit('Spageti Bolognese')">Pasūtīt</button></li>
+  <li>Spageti Carbonara - 7€ <button onclick="pasutit('Spageti Carbonara')">Pasūtīt</button></li>
+</ul>
+
+<h2>Dzērieni</h2>
+<ul>
+  <li>Coca-Cola - 2€ <button onclick="pasutit('Coca-Cola')">Pasūtīt</button></li>
+  <li>Minerālūdens - 1€ <button onclick="pasutit('Minerālūdens')">Pasūtīt</button></li>
+</ul>
+
+<script>
+function pasutit(prece) {
+  alert("Demo: pasūtījums nosūtīts - " + prece);
+  // nākotnē šeit var pievienot fetch() uz POS API
+}
+</script>
+</body>
+</html>
